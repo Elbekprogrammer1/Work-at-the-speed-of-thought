@@ -1,0 +1,32 @@
+.management {
+    margin-top: 150px;
+    display: flex;
+}
+
+.left {
+    width: 480px;
+    height: 356px;
+    border: 1px solid red;
+}
+
+.left b {
+    display: inline;
+    margin-top: 80px;
+    font-size: 16px;
+    font-weight: 600;
+    color: #22343D;
+}
+
+.left h2 {
+    margin-top: 20px;
+    font-size: 32px;
+    font-weight: 700;
+    color: #22343D;
+}
+
+.left p {
+    margin-top: 20px;
+    font-size: 16px;
+    font-weight: 400;
+    color: #22343D;
+}
