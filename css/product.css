@@ -1,6 +1,10 @@
+#product {
+    background: linear-gradient(to bottom, white, #dedede);
+    clip-path: ellipse(100% 100% at 50% 0%);
+}
+
 .product {
-    /* background: linear-gradient(to bottom, white, #f5f5f5);
-    clip-path: ellipse(100% 70% at 50% 0%); */
+
 
     margin-top: 50px;
 }

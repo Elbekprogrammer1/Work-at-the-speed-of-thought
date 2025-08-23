@@ -1,4 +1,5 @@
 .management {
+    justify-content: space-between;
     margin-top: 150px;
     display: flex;
 }
@@ -6,7 +7,7 @@
 .left {
     width: 480px;
     height: 356px;
-    border: 1px solid red;
+    /* border: 1px solid red; */
 }
 
 .left b {

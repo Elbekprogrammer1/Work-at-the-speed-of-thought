@@ -1,0 +1,32 @@
+.customer {
+    margin-top: 100px;
+    display: flex;
+    justify-content: space-between;
+}
+
+.qator {
+    display: inline-block;
+    width: 427px;
+
+}
+
+.with_nav {
+    display: flex;
+    width: 450px;
+    margin-top: 40px;
+    /* border: 1px solid red; */
+    align-items: center;
+    font-size: 16px;
+    font-weight: 400;
+}
+
+/* colabrate */
+.colabarative {
+    margin-top: 100px;
+    display: flex;
+    justify-content: space-between;
+}
+
+.cloba_left {
+    width: 416px;
+}
